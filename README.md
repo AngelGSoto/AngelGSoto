@@ -7,8 +7,8 @@ Welcome to my profile! I'm an astronomer passionate about understanding the univ
 I was born in Valledupar, Cesar, Colombia, and grew up in Manaure, Cesar. My journey in education and research has taken me across Latin America, enriching my perspective on science and collaboration.
 
 ### Academic Background
-🎓 **Postdoctoral Researcher** at Instituto de Astrofísica de La Plata, CONICET -- UNLP, La Plata, Argentina.  
 🎓 **Postdoctoral Position** at Instituto de Astronomia, Geofísica e Ciências Atmosféricas (IAG), Universidade de São Paulo, Brazil.  
+🎓 **Postdoctoral Researcher** at Instituto de Astrofísica de La Plata, CONICET -- UNLP, La Plata, Argentina.  
 🎓 **Ph.D. in Astronomy** from Observatório do Valongo, Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.  
 🎓 **Master's Degree in Astrophysics** from CRyA, UNAM, Morelia, Michoacán, Mexico.  
 🎓 **Bachelor of Education in Mathematics and Physics** from Universidad Popular del Cesar, Colombia.  
